@@ -1,0 +1,12 @@
+DL PROJECT-1
+Potato Disease Classification using CNN
+
+link: https://youtu.be/dGtDTjYs3xc?si=Ejp_ugqXgcigGNvi
+
+PROBLEM STATEMENT
+Farmers growing potato face economic losses because of diseases:
+1. early blight - bcos of fungus
+2. late blight 
+
+Treatment of both is different, so it is important to identify which one it is.
+
